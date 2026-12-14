@@ -26,6 +26,11 @@
       "name": "explainer3d-reel",
       "source": "./plugins/explainer3d-reel",
       "description": "Bikin video cerita 3D gaya 'what happens if' (cutaway, narator, caption) pakai VidLab + ElevenLabs, sekitar $2.60 per menit."
+    },
+    {
+      "name": "elsewhere-shorts",
+      "source": "./plugins/elsewhere-shorts",
+      "description": "Bikin Shorts explainer 3D full pakai kode three.js, dirender di komputer sendiri (gratis, tanpa kredit AI video)."
     }
   ]
 }
