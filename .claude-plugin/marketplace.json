@@ -1,10 +1,31 @@
 {
   "name": "any-skill-ai",
-  "owner": { "name": "Cathelynnn" },
-  "metadata": { "description": "Kumpulan skill & plugin Claude milik Cathelynnn" },
+  "owner": {
+    "name": "Cathelynnn"
+  },
+  "metadata": {
+    "description": "Kumpulan skill & plugin Claude milik Cathelynnn"
+  },
   "plugins": [
-    { "name": "explainer-videos", "source": "./plugins/explainer-videos", "description": "Bikin video explainer animasi (Remotion) sampai jadi MP4." },
-    { "name": "remotion", "source": "./plugins/remotion", "description": "Skill resmi Remotion (salinan remotion-dev/skills v4.0.549)." },
-    { "name": "creative-libs", "source": "./plugins/creative-libs", "description": "Panduan library animasi, 3D, fisika, audio & video." }
+    {
+      "name": "explainer-videos",
+      "source": "./plugins/explainer-videos",
+      "description": "Bikin video explainer animasi (Remotion) sampai jadi MP4."
+    },
+    {
+      "name": "remotion",
+      "source": "./plugins/remotion",
+      "description": "Skill resmi Remotion (salinan remotion-dev/skills v4.0.549)."
+    },
+    {
+      "name": "creative-libs",
+      "source": "./plugins/creative-libs",
+      "description": "Panduan library animasi, 3D, fisika, audio & video."
+    },
+    {
+      "name": "explainer3d-reel",
+      "source": "./plugins/explainer3d-reel",
+      "description": "Bikin video cerita 3D gaya 'what happens if' (cutaway, narator, caption) pakai VidLab + ElevenLabs, sekitar $2.60 per menit."
+    }
   ]
 }
