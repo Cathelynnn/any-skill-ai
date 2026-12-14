@@ -1,0 +1,10 @@
+{
+  "name": "any-skill-ai",
+  "owner": { "name": "Cathelynnn" },
+  "metadata": { "description": "Kumpulan skill & plugin Claude milik Cathelynnn" },
+  "plugins": [
+    { "name": "explainer-videos", "source": "./plugins/explainer-videos", "description": "Bikin video explainer animasi (Remotion) sampai jadi MP4." },
+    { "name": "remotion", "source": "./plugins/remotion", "description": "Skill resmi Remotion (salinan remotion-dev/skills v4.0.549)." },
+    { "name": "creative-libs", "source": "./plugins/creative-libs", "description": "Panduan library animasi, 3D, fisika, audio & video." }
+  ]
+}

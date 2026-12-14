@@ -1,0 +1,5 @@
+{
+  "name": "creative-libs",
+  "version": "0.1.0",
+  "description": "Panduan pakai library animasi, 3D, fisika, grafis, audio dan video: anime.js, Motion Canvas, d3-interpolate, maath, three.js, three-mesh-bvh, react-postprocessing, gl-react, pixi-viewport, Blender, Bullet, Tone.js, audiowaveform, ffmpeg.wasm, FFmpeg."
+}
